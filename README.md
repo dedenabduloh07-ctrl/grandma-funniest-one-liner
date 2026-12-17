@@ -1,9 +1,12 @@
 # Grandma's Funniest One-Liner
 
-One text from Grandma: the will has been changed, the wifi password is the real inheritance, and visiting hours have mysteriously improved.
+One text from Grandma: the will has been changed, you get the
+house, your brother gets the wifi password — the real inheritance —
+and somehow visiting hours have improved overnight. Signed, of
+course, with xoxo.
 
-A make.fun bounty entry. `main.py` (Python standard library only) writes
-the entry to `/output/entry.txt`.
+A make.fun bounty entry. `main.py` (Python standard library only)
+writes the entry to `/output/entry.txt`.
 
 Bounty: https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e
 
